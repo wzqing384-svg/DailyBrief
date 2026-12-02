@@ -6,20 +6,20 @@
       "title": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "excerpt": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "meta": "Python · ★ 32,032 · 🍴 3,230 · 📈 1,587 stars today",
+      "meta": "Python · ★ 32,041 · 🍴 3,230 · 📈 1,587 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "为 Claude Code 提供漏洞挖掘与外部红队能力的技能包，集成 85 个技能、16 条斜杠命令，并整理 24 类漏洞的 681 种公开报告模式；安全工程师可用它辅助代码审计、漏洞复现与报告排查。"
+      "summary": "为 Claude Code 提供漏洞狩猎与外部红队测试的技能包，包含 85 个技能、16 个斜杠命令，并按 24 类核心漏洞整理 681 个已披露报告模式。安全研究员与开发团队可用它系统审计代码、排查常见缺陷，并辅助建立标准化检查流程。"
     },
     {
       "sourceId": "github-trending",
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "excerpt": "An agentic skills framework & software development methodology that works.",
-      "meta": "Shell · ★ 330,748 · 🍴 29,612 · 📈 1,022 stars today",
+      "meta": "Shell · ★ 330,752 · 🍴 29,612 · 📈 1,022 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "面向 AI 编码代理的技能框架与软件开发方法论，把可复用流程、验证纪律和任务拆解组织成 Agent Skills，让 Claude Code 等代理更稳定地完成分析、实现与测试，适合规范 AI 编码流程的团队。"
+      "summary": "面向编码智能体的技能框架与软件开发方法论，把开发实践组织成可复用技能，指导代理以一致方式推进任务、产出代码并验证结果。适合接入 Claude Code 等工具的开发者，以及希望标准化 AI 协作流程、减少执行漂移的研发团队。"
     },
     {
       "sourceId": "github-trending",
@@ -29,47 +29,47 @@
       "meta": "Python · ★ 69,558 · 🍴 6,536 · 📈 618 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "面向 AI Agent 的软件命令行化方案，通过 CLI-Hub 将应用能力整理为可调用的 CLI 接口，让代理以结构化方式操作软件并串联自动化流程；适合构建内部工具 Agent、接口封装与工作流自动化。"
+      "summary": "面向 AI Agent 的软件命令行化工具箱，目标是让缺少 API 或自动化接口的应用也能被程序驱动。项目为不同软件构建 CLI 接入方式并汇总到 CLI-Hub，开发者可借此让 Claude Code、Codex 等编码代理完成跨软件操作，减少手工点击与流程编排。"
     },
     {
       "sourceId": "github-trending",
       "title": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "excerpt": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "meta": "Python · ★ 74,407 · 🍴 9,876 · 📈 699 stars today",
+      "meta": "Python · ★ 74,414 · 🍴 9,876 · 📈 699 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "从零训练 6400 万参数小模型的开源项目，主打两小时内完成训练，并提供数据准备、模型训练与推理示例。适合学习大模型训练全流程，也方便开发者在有限算力下构建可私有部署的轻量语言模型。"
+      "summary": "一套从零训练 6400 万参数语言模型的轻量实践，主打两小时内跑通数据准备、模型配置、训练与推理流程。代码结构紧凑、对硬件要求较低，适合教学 LLM 原理、验证训练脚本，或在消费级设备上快速迭代自用小模型的开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "excerpt": "Cursor plugin specification and official plugins",
-      "meta": "TypeScript · ★ 20,910 · 🍴 2,486 · 📈 228 stars today",
+      "meta": "TypeScript · ★ 20,911 · 🍴 2,486 · 📈 228 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "定义 Cursor 插件规范并收录官方插件，为编辑器扩展提供统一实现方式。开发者可据此开发或复用自定义命令与能力，把外部流程接入编码助手，适合维护编辑器扩展、内部研发工具及 AI 编程组件的团队。"
+      "summary": "Cursor 官方插件规范与官方插件合集，为外部能力接入 AI 编程环境定义统一的结构、配置和调用约定。开发者可据此封装工具，让 Cursor 内的 Agent 按需使用自定义功能；团队也能参考官方实现降低扩展与维护成本。"
     },
     {
       "sourceId": "github-trending",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "excerpt": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "meta": "TypeScript · ★ 214,704 · 🍴 11,443 · 📈 814 stars today",
+      "meta": "TypeScript · ★ 214,708 · 🍴 11,443 · 📈 814 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "为 AI Agent 提供网页抓取、爬取与结构化提取能力，并连接 Alexandria 知识库；开发者可把实时网页转成干净的 Markdown 或 JSON，用于检索增强生成、资料采集与代理工具调用，适合需要网络上下文的应用。"
+      "summary": "面向 AI Agent 的网页知识基础设施，通过爬取、搜索与结构化提取把公开网页转成可用上下文，并提供 API 与 MCP 等接入方式。开发者可用它为智能体补充实时资料、构建检索增强流程，或批量抽取文章、页面和站点内容。"
     },
     {
       "sourceId": "github-trending",
       "title": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
       "excerpt": "The official NGINX Open Source repository.",
-      "meta": "C · ★ 34,178 · 🍴 8,691 · 📈 145 stars today",
+      "meta": "C · ★ 34,179 · 🍴 8,691 · 📈 145 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "NGINX 官方开源仓库，涵盖高性能 Web 服务器、反向代理、负载均衡与流式转发等核心代码。它是部署互联网服务、API 网关和静态资源的基础设施，运维与平台团队通常会直接跟踪其版本并按需编译模块。"
+      "summary": "NGINX 高性能开源 Web 服务器的官方源码仓库，涵盖 HTTP 服务、反向代理、负载均衡及模块化扩展等核心实现，采用事件驱动架构处理海量并发连接。运维人员可用它搭建网站与 API 网关，开发者则可研读服务器代码或编写自定义模块。"
     },
     {
       "sourceId": "github-trending",
@@ -79,87 +79,87 @@
       "meta": "C++ · ★ 13,504 · 🍴 4,029 · 📈 164 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "英特尔开源的 AI 推理优化与部署工具包，支持模型转换、量化、压缩及异构硬件加速，可将训练好的模型适配到 CPU、GPU 等后端。边缘计算与 AI 应用开发者可用它降低推理延迟和资源开销。"
+      "summary": "OpenVINO 是用于优化和部署 AI 推理的开源工具集，支持模型转换、压缩与量化，并通过统一运行时适配 CPU、GPU 等异构硬件。算法工程师可压缩视觉、语言模型以降低延迟和资源消耗，也可将其接入现有应用进行本地或边缘部署。"
     },
     {
       "sourceId": "github-trending",
       "title": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "meta": "HTML · ★ 77,307 · 🍴 5,397 · 📈 897 stars today",
+      "meta": "HTML · ★ 77,313 · 🍴 5,397 · 📈 897 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "面向 Claude Code、Codex、Cursor 等编码代理的编辑级图表设计技能，提供 54 种图型，以独立 HTML 和 SVG 输出，强调清晰排版而非阴影堆叠或 Mermaid 式粗陋效果，适合生成架构图、流程图与技术文档配图。"
+      "summary": "为 Claude Code、Codex、GitHub Copilot、Cursor 等编码智能体提供图表设计技能，支持 54 种图型，以自包含 HTML 和 SVG 输出，强调编辑式排版、清晰配色且不使用阴影。设计师、文档团队及需自动生成架构图、流程图的开发者可用它替代低质量 AI 图表。"
     },
     {
       "sourceId": "github-trending",
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "excerpt": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "meta": "Python · ★ 79,089 · 🍴 7,156 · 📈 757 stars today",
+      "meta": "Python · ★ 79,093 · 🍴 7,157 · 📈 757 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "跨 Reddit、X、YouTube、HN、Polymarket 与网页检索近期话题的 AI Agent 技能，并将多源材料合成为带依据的摘要；适合做舆情扫描、趋势调研，以及产品决策或内容策划前的事实核查。"
+      "summary": "让 AI Agent 围绕指定主题调研近期信息的技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket 与公开网页检索，再综合成带来源依据的摘要。内容研究者、增长团队和需要快速掌握舆论、市场动向或技术趋势的人员，可用它压缩多平台信息搜集时间。"
     },
     {
       "sourceId": "github-trending",
       "title": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "excerpt": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "meta": "TypeScript · ★ 15,353 · 🍴 1,845 · 📈 465 stars today",
+      "meta": "TypeScript · ★ 15,357 · 🍴 1,845 · 📈 465 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "为 Stitch MCP 服务器配套的 Agent Skills 库，遵循 Agent Skills 开放标准，可被 Antigravity、Gemini CLI、Claude Code 等编码代理使用。开发者能以自然语言驱动界面设计、生成和迭代，适合构建前端原型设计工作流。"
+      "summary": "面向 Stitch MCP 服务的 Agent Skills 技能库，每个技能都遵循 Agent Skills 开放标准，可用于驱动 Stitch 完成相关设计任务。开发者可将其接入 Antigravity、Gemini CLI、Claude Code 等编码代理，复用标准化能力，并避免为不同代理重复编写工作流。"
     },
     {
       "sourceId": "github-trending",
       "title": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "excerpt": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "meta": "Shell · ★ 10,284 · 🍴 868 · 📈 571 stars today",
+      "meta": "Shell · ★ 10,285 · 🍴 870 · 📈 571 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "开源的应用商店合规手册与提交前检查工具，覆盖 App Store 和 Google Play 常见拒审问题，包含 128 类拒审模式及修复建议，并校验隐私清单、Data Safety 与关键截止日期；适合移动开发者和发布负责人自查。"
+      "summary": "汇总 App Store 与 Google Play 常见拒审风险的公开手册和提交前检查工具，整理 128 类拒审模式及修复办法，并核对隐私清单、数据安全声明和 117 项合规期限。移动开发者、发行团队与外包团队可用它在上传前自查，减少因配置遗漏或政策更新导致的退回。"
     },
     {
       "sourceId": "github-trending",
       "title": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "excerpt": "The open-source agent for CI/CD reliability.",
-      "meta": "Python · ★ 17,382 · 🍴 2,382 · 📈 314 stars today",
+      "meta": "Python · ★ 17,385 · 🍴 2,382 · 📈 314 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "面向 CI/CD 可靠性的开源 Agent，可接入流水线分析构建、测试与发布中的失败和不稳定环节，协助定位根因并提出修复方向；适合平台工程、SRE 与 DevOps 团队自动排查故障、减少发布回滚。"
+      "summary": "面向 CI/CD 可靠性的开源智能体，可接入流水线日志、告警与部署上下文，分析失败原因、定位可靠性风险并给出修复建议。SRE、DevOps 与平台工程团队可把它接入现有自动化流程，用于故障排查、变更审查和减少线上发布事故。"
     },
     {
       "sourceId": "github-trending",
       "title": "toeverything/AFFiNE",
       "url": "https://github.com/toeverything/AFFiNE",
       "excerpt": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "meta": "TypeScript · ★ 81,381 · 🍴 6,112 · 📈 485 stars today",
+      "meta": "TypeScript · ★ 81,388 · 🍴 6,112 · 📈 485 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "开源、可定制且隐私优先的知识库与协作白板，将文档写作、任务规划、看板整理和团队创作融合在一起，定位为 Notion 与 Miro 的替代方案；适合个人知识管理、团队项目协作及本地数据沉淀。"
+      "summary": "AFFiNE 是一款隐私优先的开源知识库，把文档编辑、白板协作、数据整理与任务规划放进同一工作区，支持高度自定义与多端使用。个人可管理笔记和创作资料，团队可用它替代 Notion、Miro 组合方案，尤其适合重视本地数据控制与可扩展性的组织。"
     },
     {
       "sourceId": "github-trending",
       "title": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "excerpt": "The only downloader you need. 下载器的集大成者。",
-      "meta": "Python · ★ 22,917 · 🍴 1,613 · 📈 821 stars today",
+      "meta": "Python · ★ 22,923 · 🍴 1,614 · 📈 821 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "集多种下载方式于一体的桌面下载器，覆盖直链、磁力与 BT 等场景，并提供批量任务、断点续传和速度管理等能力。个人用户与内容团队可用它集中管理大文件、媒体素材和长时间下载任务。"
+      "summary": "一款功能整合型开源下载器，把多协议下载、任务队列、断点续传与高速传输等能力集中到统一桌面界面，减少在多款工具间切换。它可作为日常文件获取入口，适合需要处理链接、批量任务或长时下载的普通用户与技术用户。"
     },
     {
       "sourceId": "github-trending",
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "excerpt": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "meta": "Python · ★ 20,379 · 🍴 2,891 · 📈 799 stars today",
+      "meta": "Python · ★ 20,389 · 🍴 2,892 · 📈 799 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "本地优先的开源 AI 视频剪辑工具，可将播客、访谈、课程等长视频自动切为短视频，生成字幕、封面和发布文案，并提供 MCP server 接入代理；适合内容团队批量制作抖音、小红书、TikTok、Reels 素材。"
+      "summary": "本地优先的开源 AI 视频剪辑工具，可自动把播客、访谈、课程等长视频切分为短视频，并生成字幕、封面与发布文案，同时提供 MCP 服务供智能体调用。创作者可用零订阅方式完成内容再利用，再分发到抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
     },
     {
       "sourceId": "v2ex-hot",
@@ -657,276 +657,6 @@
       "source": "OpenAI News"
     },
     {
-      "sourceId": "deepmind-blog",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "excerpt": "",
-      "publishedAt": "2026-12-01T17:01:46.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "publishedAt": "2026-12-01T16:58:29.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "publishedAt": "2026-11-24T13:07:53.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "publishedAt": "2026-11-23T16:59:40.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "excerpt": "",
-      "publishedAt": "2026-11-18T21:35:43.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Genie 4 is now available",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "excerpt": "",
-      "publishedAt": "2026-11-18T18:13:42.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "excerpt": "",
-      "publishedAt": "2026-11-12T18:00:50.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "excerpt": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "publishedAt": "2026-11-11T15:00:15.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "excerpt": "",
-      "publishedAt": "2026-11-10T16:03:47.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "publishedAt": "2026-11-10T12:02:28.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Opening the datasets behind our AI weather models",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "excerpt": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "publishedAt": "2026-11-10T11:13:04.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "excerpt": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "publishedAt": "2026-11-09T19:51:47.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "excerpt": "",
-      "publishedAt": "2026-11-05T17:05:16.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "excerpt": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "publishedAt": "2026-11-03T17:01:49.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Speeding up planning decisions with AI",
-      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-      "excerpt": "Google DeepMind and UK government work together to reduce planning assessment times",
-      "publishedAt": "2026-10-30T14:18:30.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "excerpt": "",
-      "publishedAt": "2026-10-28T17:00:58.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Genie 4: A new generation of world simulation",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "excerpt": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "publishedAt": "2026-10-27T16:01:38.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Beyond tree cover: mapping the world’s forest types",
-      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-      "excerpt": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-      "publishedAt": "2026-10-22T14:30:24.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-      "excerpt": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
-      "publishedAt": "2026-10-15T16:08:03.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
-      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "excerpt": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
-      "publishedAt": "2026-10-14T02:00:14.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Developing Gemini 4 Argon responsibly and safely",
-      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-      "excerpt": "",
-      "publishedAt": "2026-10-13T19:43:07.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Argon for Robotics",
-      "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-      "excerpt": "",
-      "publishedAt": "2026-10-13T16:01:58.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Argon: Built to solve your hardest problems",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-      "excerpt": "",
-      "publishedAt": "2026-10-13T16:01:52.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
-      "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-      "excerpt": "",
-      "publishedAt": "2026-10-06T19:57:04.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Argon: our next era of frontier intelligence",
-      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "excerpt": "",
-      "publishedAt": "2026-09-30T20:01:45.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing SynthID Bio",
-      "url": "https://deepmind.google/blog/introducing-synthid-bio/",
-      "excerpt": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
-      "publishedAt": "2026-09-30T15:03:07.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 3.8 Live with Live Avatar",
-      "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-      "excerpt": "",
-      "publishedAt": "2026-09-24T16:20:39.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Advancing Private AI Compute with secure, server-side memory",
-      "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
-      "excerpt": "Introducing private, server-side memory to Private AI Compute for personal AI.",
-      "publishedAt": "2026-09-23T16:00:57.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 3.8 text-to-speech says hello",
-      "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-      "excerpt": "",
-      "publishedAt": "2026-09-23T15:25:14.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-      "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
-      "excerpt": "",
-      "publishedAt": "2026-09-15T17:05:57.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
       "sourceId": "huggingface-blog",
       "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
       "url": "https://huggingface.co/blog/allenai/dr-tulu2",
@@ -1202,10 +932,9 @@
       "url": "https://huggingface.co/papers/2611.41434",
       "excerpt": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specif",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "meta": "👍 69",
+      "meta": "👍 72",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "面向长时程 LLM Agent 中隐蔽且复杂的安全风险，提出 AgentDoG2 高效对齐框架，统一进行风险刻画、评测与缓解，针对长任务中难以及时发现的安全隐患，为安全评估和干预提供方法基础。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1213,10 +942,9 @@
       "url": "https://huggingface.co/papers/2612.02084",
       "excerpt": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "meta": "👍 25",
+      "meta": "👍 27",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对日常助理与科研任务耗时远超单轮响应的问题，提出 Sage-Interaction 全能交互模型，将实时全双工通信与智能体任务委派结合，使模型能在持续对话中推进长程任务。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1226,8 +954,7 @@
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "meta": "👍 20",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "面向代码生成视频的复杂时空一致性问题，提出 VideoRSI 可验证自我改进框架：LLM 导演编写 3D 场景程序，视频模型负责渲染，并通过可靠的程序验证检验生成结果，形成可反馈优化的闭环。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1237,8 +964,7 @@
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "meta": "👍 17",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对历史依赖型具身任务中机器人难以利用过往观察的问题，提出 MemJev，以循环视觉记忆辅助选择下一子目标和目标对象，再调用预训练动作策略执行，避免为每一步动作重新训练策略。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1248,8 +974,7 @@
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "meta": "👍 17",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对 OPSD 训练问题与特权信息配对价值随模型变化、难以筛选的问题，提出零数据 On-Policy Self-Evolution（OPSE），将自我蒸馏与在线迭代结合，动态利用模型自身 rollout 改进学习效果。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1259,8 +984,7 @@
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "meta": "👍 17",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "提出 NL2Repo-Pro 基准，面向多语言、生产规模级代码库开发，以自然语言需求逐项定义并评估功能，考察 coding agent 从需求构建大型仓库时对复杂规格与持续实现的处理能力。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1270,8 +994,7 @@
       "publishedAt": "2026-11-29T00:00:00.000Z",
       "meta": "👍 16",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对 omni-modal 大模型将音视频片段展开为数千 token 所造成的高推理开销，提出一种出乎意料地简单的压缩方案，摆脱关键帧选择、跨模态 token 配对及额外模型评分等启发式处理，以降低推理成本。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1281,8 +1004,7 @@
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "meta": "👍 14",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对流式 VLM 视觉记忆通常只能选择、合并或丢弃证据且精度固定的问题，提出 Memryoshka 自适应保真视频记忆，依据视觉 token 在特征维度上的高可压缩性，以较少精度损失保存对下游任务有用的信息。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1292,8 +1014,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "meta": "👍 13",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对世界动作模型依赖视频生成骨干、联合预测动作与未来视觉而训练开销高的问题，提出 LeanWAM，以精简的想象过程替代冗长未来视觉建模，在保留动作决策所需动力学信息的同时提升训练效率。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1303,8 +1024,7 @@
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "meta": "👍 11",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对扩散模型后训练仅用标量奖励加权采样器、难以直接优化且样本效率低的问题，提出 VaRL，将价值估计引入强化学习式更新，以价值辅助的策略梯度更直接利用奖励信号并改善训练效率。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1312,10 +1032,9 @@
       "url": "https://huggingface.co/papers/2611.41907",
       "excerpt": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion mode",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "meta": "👍 10",
+      "meta": "👍 11",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对重复动作计数中视觉相似可能对应单周期内姿势复现、暂停或静态背景的问题，提出 DiffRAC，引入视频扩散模型的运动先验，依据完整连续运动周期而非表面相似性识别并计数重复动作。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1323,10 +1042,19 @@
       "url": "https://huggingface.co/papers/2611.40962",
       "excerpt": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this proc",
       "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 10",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+      "url": "https://huggingface.co/papers/2611.41757",
+      "excerpt": "Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
       "meta": "👍 9",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "面向自主科研的选题与洞察生成，提出 InsightPro，将文献积累中的领域知识凝练为紧凑表示，并连接跨领域概念以辅助发现重要问题、提出解释与解决机制，推动自主研究从知识综合起步。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1336,8 +1064,7 @@
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "meta": "👍 8",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对现有视觉 Agent 多在稳定工作区执行任务、难以反映动态环境交互能力的问题，提出 LiveCraft 长时程视觉 Agent 基准，在实时开放世界中评测感知、决策与持续行动，检验环境变化下的任务完成表现。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1347,19 +1074,7 @@
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "meta": "👍 8",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "基于 VLM 已具备的世界知识、编程、二维定位和数学能力，提出 RoMA，通过扩展训练环境将 RGB 图像中的三维几何理解与代码化世界建模转化为 agentic world model 和通用机器人策略。"
-    },
-    {
-      "sourceId": "huggingface-papers",
-      "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
-      "url": "https://huggingface.co/papers/2611.41757",
-      "excerpt": "Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "meta": "👍 8",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "提出 WorldOlympiad 2.0，用自进化 Agent harness 生成并组织物理可验证任务，并以连续动作评测替代固定任务集和被动视频判分，跨模拟器、机器人形态与 rollout 模式评估物理合理性、三维几何及指令对齐。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1369,8 +1084,7 @@
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "meta": "👍 8",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对 speculative drafter 依赖目标模型隐藏状态、离线缓存占用资源高的问题，指出离线缓存训练可比在线训练节省约 2 至 3 倍 GPU 时间，并提出 SpecZip，在压缩隐藏状态缓存上训练以降低开销。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1380,8 +1094,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "meta": "👍 7",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对代码审查意见为开放式自然语言、正确性难以验证且高质量数据不足的问题，提出 LegoReview，从 Pull Request 历史中提取审查轨迹，并利用后续代码变更作为验证依据，规模化构造可靠的代码审查训练数据。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1391,8 +1104,7 @@
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "meta": "👍 6",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对视频 OPSD 依赖昂贵、固定的人工特权标注的问题，提出 MLLM-as-an-Annotator，由多模态大模型在线标注视频并提供 token 级监督，降低标注成本，使自我蒸馏适配不断变化的学生 rollout 分布。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1402,8 +1114,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "meta": "👍 5",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "提出 GROW 诊断性第一视角 VideoQA 基准，面向果园决策场景，评测模型能否结合细粒度视觉观察与专业栽培知识解释农业操作决策，并定位其感知、知识和推理环节的不足。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1413,8 +1124,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "meta": "👍 4",
       "category": "tech",
-      "source": "HuggingFace Trending Papers",
-      "summary": "针对移动端 GUI grounding 需在严格分辨率与算力预算下定位点击位置、而自回归坐标生成延迟高的问题，提出 Manina-4B-HD-1.0，以单次前向预测完成定位，将视觉输入限制在 1,280 token 预算内。"
+      "source": "HuggingFace Trending Papers"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1443,6 +1153,16 @@
       "excerpt": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises t",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "meta": "👍 3",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+      "url": "https://huggingface.co/papers/2612.02403",
+      "excerpt": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 2",
       "category": "tech",
       "source": "HuggingFace Trending Papers"
     },
@@ -1498,21 +1218,11 @@
     },
     {
       "sourceId": "huggingface-papers",
-      "title": "Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis",
-      "url": "https://huggingface.co/papers/2609.30115",
-      "excerpt": "Conventional neural networks store static weight tensors permanently in memory (O(W)) and optimize toward zero-loss equilibria (L -> 0), incurring severe memory-movement energy penalties, representation collapse, and fragility under streaming perturbations. Building upon Fractal Neural Synthesis (FN",
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "meta": "👍 2",
-      "category": "tech",
-      "source": "HuggingFace Trending Papers"
-    },
-    {
-      "sourceId": "huggingface-papers",
-      "title": "MoTA: Moment-Tilted Attention for Looped Transformers",
-      "url": "https://huggingface.co/papers/2611.39477",
-      "excerpt": "Looped Transformers increase the computational depth of language models by repeatedly applying shared layers. However, standard looped Transformers rely on hidden-state updates to guide subsequent attention reads, leaving the next retrieval goal implicit. In this paper, we introduce Moment-Tilted At",
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "meta": "👍 2",
+      "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.02012",
+      "excerpt": "Evaluating robot-use agents on long-horizon tasks requires diverse physical environments with verifiable solutions and outcomes. We introduce RoboEscape, a framework for generating verifiable escape rooms for robot-use agents. To escape, an agent must explore rooms, discover and combine clues, opera",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 1",
       "category": "tech",
       "source": "HuggingFace Trending Papers"
     },
@@ -2238,13 +1948,23 @@
     },
     {
       "sourceId": "bloomberg-markets",
+      "title": "Tata Steel’s APL Deal Overhaul Calms Investors, Steadies Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/tata-steel-s-apl-deal-overhaul-calms-investors-steadies-stocks",
+      "excerpt": "Tata Steel Ltd.’s overhaul of its deal with APL Apollo Tubes Ltd. appeared to have calmed investors with shares of both companies stabilizing Wednesday after a turbulent week.",
+      "publishedAt": "2026-12-02T05:44:46.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "塔塔钢铁与印度阿波罗钢管公司调整交易安排后，两家公司股价周三趋于稳定；经历此前一周剧烈波动后，投资者对重组后交易条款的反应趋稳。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
       "title": "Veolia CEO Sees Massive Asia Water Opportunity in AI",
       "url": "https://www.bloomberg.com/news/videos/2026-12-02/veolia-ceo-sees-massive-asia-water-opportunity-in-ai-video",
       "excerpt": "Veolia CEO Estelle Brachlianoff sees significant growth opportunities across Asia as AI, semiconductor and other industries increase demand for water treatment and recycling. The company is expanding across markets including China, Australia, India, Singapore and Taiwan. She speaks with Haidi Stroud",
       "publishedAt": "2026-12-02T05:09:13.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "威立雅首席执行官埃斯特尔·布拉赫利亚诺夫表示，人工智能、半导体等产业推高亚洲水处理与回收需求，带来显著增长机会；公司正拓展中国、澳大利亚、印度、新加坡和台湾市场。"
+      "summary": "威立雅首席执行官埃斯特尔·布拉利安诺夫表示，人工智能、半导体等产业扩大用水处理和回收需求，为亚洲带来显著增长机会；公司正拓展中国、澳大利亚、印度、新加坡和台湾市场。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2281,7 +2001,7 @@
       "publishedAt": "2026-12-02T05:01:07.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "三井商船社长兼首席执行官田村淳太郎预计，高运费令客户不愿锁定长期合同，未来油轮租赁合同将更多转向一至三年期，而非更长期限。"
+      "summary": "三井商船海上运输公司总裁兼首席执行官田村淳太郎预计，受高运费影响，客户将更多选择一至三年期油轮合同，而非锁定更长期协议。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2406,15 +2126,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
       "excerpt": "Gold extended losses as strong US jobs data pushed the dollar and Treasury yields higher, affirming bets for an interest-rate hike by the Federal Reserve next week.",
       "publishedAt": "2026-12-02T00:06:09.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Yen Falls to Weakest Since July, Reviving Intervention Risk",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch",
-      "excerpt": "The yen weakened past the closely watched level of 160 per dollar, putting traders on alert for potential intervention by Japanese authorities to support the currency.",
-      "publishedAt": "2026-12-01T16:55:23.000Z",
       "category": "finance",
       "source": "Bloomberg Markets"
     },
@@ -2606,7 +2317,7 @@
       "publishedAt": "2026-12-02T05:31:57.000Z",
       "category": "finance",
       "source": "Financial Times",
-      "summary": "《金融时报》早报称，沃伦·巴菲特于96岁去世；本期简报还关注黄仁勋承认英伟达芯片被走私进入中国，以及特朗普与普京的燃料协议。"
+      "summary": "英国《金融时报》晨间简报称，美国投资人沃伦·巴菲特于96岁去世；简报还关注英伟达芯片事件，以及特朗普与普京达成的燃料协议。"
     },
     {
       "sourceId": "ft-companies",
@@ -2616,7 +2327,7 @@
       "publishedAt": "2026-12-02T05:14:33.000Z",
       "category": "finance",
       "source": "Financial Times",
-      "summary": "英伟达首席执行官黄仁勋在美国国会听证会上承认，英伟达芯片曾被走私进入中国；外交事务委员会主席指其对相关情况表现出故意视而不见。"
+      "summary": "英伟达首席执行官黄仁勋在美国国会听证会上承认，公司芯片曾被走私进入中国；外交事务委员会主席称这位复任负责人存在「故意无视」行为。"
     },
     {
       "sourceId": "ft-companies",
@@ -2626,7 +2337,7 @@
       "publishedAt": "2026-12-02T05:01:01.000Z",
       "category": "finance",
       "source": "Financial Times",
-      "summary": "特朗普与普京达成的柴油进口安排未能推进，最后一艘油轮改变航向；该计划原拟通过增加俄罗斯柴油进口，缓解美国通胀上升。"
+      "summary": "美国总统特朗普与俄罗斯总统普京的柴油进口安排陷入停滞，最后一艘油轮改变航向；该计划原拟增加俄罗斯燃料进口以缓解通胀飙升。"
     },
     {
       "sourceId": "ft-companies",
@@ -2636,7 +2347,7 @@
       "publishedAt": "2026-12-02T05:00:21.000Z",
       "category": "finance",
       "source": "Financial Times",
-      "summary": "安吉拉·雷纳的捐赠者索哈·阿尔萨德克持有一家永久产权投资公司股份；她在雷纳于4月重返内阁、担任住房事务大臣前捐赠了2.5万英镑。"
+      "summary": "索哈·阿尔萨德克在4月向英国住房大臣安吉拉·雷纳捐赠2.5万英镑；雷纳其后重返内阁，捐赠者持有一家永久产权物业投资公司的股份。"
     },
     {
       "sourceId": "ft-companies",
@@ -2646,7 +2357,7 @@
       "publishedAt": "2026-12-02T05:00:21.000Z",
       "category": "finance",
       "source": "Financial Times",
-      "summary": "韦尔律师事务所的内部问题使其无力应对大型律师事务所的新现实并陷入崩塌；文章检视其内部问题及所面临的困境与后果。"
+      "summary": "英国律师事务所韦尔因内部问题，无法应对当前经营环境和行业新现实，陷入崩溃；文章梳理其衰落过程及难以适应大型律师事务所要求的原因。"
     },
     {
       "sourceId": "ft-companies",
@@ -2656,7 +2367,7 @@
       "publishedAt": "2026-12-02T05:00:21.000Z",
       "category": "finance",
       "source": "Financial Times",
-      "summary": "西班牙政治形势转向令商界人士的希望上升，但限制移民的计划可能影响经济增长；企业对前景的乐观仍面临政策带来的增长风险。"
+      "summary": "西班牙政治格局转变令商界增长希望上升，但拟限制移民的计划可能拖累经济增长，成为经济前景改善过程中面临的主要问题。"
     },
     {
       "sourceId": "ft-companies",
@@ -2666,7 +2377,7 @@
       "publishedAt": "2026-12-02T05:00:12.000Z",
       "category": "finance",
       "source": "Financial Times",
-      "summary": "澳洲航空在悉尼至伦敦的22小时航班上采用减重的中空餐具，作为航空公司应对伊朗战争推高燃油价格、节省燃油的最新措施之一。"
+      "summary": "澳洲航空在悉尼至伦敦22小时航班上采用减重空心餐具，作为节省燃油的新尝试；受伊朗战争推高燃油价格影响，航空公司持续寻求减少燃料使用。"
     },
     {
       "sourceId": "ft-companies",
@@ -2675,8 +2386,7 @@
       "excerpt": "Shares look attractive again after the recent correction, given growth expected next year",
       "publishedAt": "2026-12-02T05:00:12.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "看空股市者关于市场即将崩盘的判断有误；在经历近期回调后，股票重新显得具有吸引力，支撑因素是市场预计明年将实现增长。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2685,8 +2395,7 @@
       "excerpt": "Challenging fraud demands closer co-operation between banks and social media companies",
       "publishedAt": "2026-12-02T05:00:12.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "应对诈骗活动激增需要银行与社交媒体公司加强协作；文章指出，若金融机构与平台缺乏更紧密合作，将难以有效遏制欺诈。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2695,8 +2404,7 @@
       "excerpt": "Advent of discount-hunting agents could make seasonal spend-fest more painful for sector",
       "publishedAt": "2026-12-02T05:00:12.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "人工智能购物代理的兴起令零售商在黑色星期五面临更大压力；消费者借助代理寻找折扣，可能使这一年度促销季对零售业更加艰难。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2853,10 +2561,10 @@
     },
     {
       "sourceId": "bbc-business",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "publishedAt": "2026-12-02T04:40:45.000Z",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "publishedAt": "2026-12-02T04:45:43.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -2875,6 +2583,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
       "publishedAt": "2026-12-02T00:49:42.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "publishedAt": "2026-12-02T04:40:45.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3055,15 +2772,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
       "publishedAt": "2026-11-27T00:58:49.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-      "publishedAt": "2026-11-26T19:55:58.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3380,7 +3088,8 @@
       "excerpt": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
       "publishedAt": "2026-12-02T04:40:45.000Z",
       "category": "politics",
-      "source": "BBC World"
+      "source": "BBC World",
+      "summary": "英伟达首席执行官黄仁勋向美国国会表示，他不认为曾向所谓中国间谍提供敏感信息；目前他正接受国会山两个委员会成员的质询。"
     },
     {
       "sourceId": "bbc-world",
@@ -3740,7 +3449,8 @@
       "excerpt": "Rebel clubs say governing body’s changes are ‘positive’ after months of complaints about transparency, fees and centralised control Get our breaking news email, free app or daily news podcast Football Queensland has agreed to commission an independent review of the way it operates as part of a deal ",
       "publishedAt": "2026-12-02T05:04:30.000Z",
       "category": "politics",
-      "source": "The Guardian"
+      "source": "The Guardian",
+      "summary": "澳大利亚足球昆士兰协会同意委托独立审查其运营，以回应草根俱乐部对5美元入场费、透明度及高度集中管理的不满；部分俱乐部称相关调整具正面意义。"
     },
     {
       "sourceId": "guardian-world",
@@ -3875,7 +3585,8 @@
       "excerpt": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
       "publishedAt": "2026-12-02T05:11:23.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "加利·埃森科特称已与反对总理本雅明·内塔尼亚胡的政党达成组建联合政府协议；相关投票及权力交接可能在数日内启动。"
     },
     {
       "sourceId": "nyt-world",
@@ -4001,7 +3712,8 @@
       "excerpt": "Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?",
       "publishedAt": "2026-12-02T05:21:23.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "美国印第安纳州卡车司机亚历山德拉·桑杜卡因爱情赴阿富汗生活，并通过TikTok账号展示当地「好的一面」；报道质疑这种叙事是否淡化塔利班统治下的问题。"
     },
     {
       "sourceId": "nyt-world",
@@ -4010,7 +3722,8 @@
       "excerpt": "With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.",
       "publishedAt": "2026-12-02T05:01:07.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "德国极右翼势力接近自1945年以来首次在州级执政之际，情报负责人加强国家机密保护，防止其领导人阻挠对极端主义案件的调查。"
     },
     {
       "sourceId": "nyt-world",
@@ -4019,7 +3732,8 @@
       "excerpt": "In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.",
       "publishedAt": "2026-12-02T04:30:05.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "纽约时报剧评称，罗莎蒙德·派克在这部伦敦转演剧中虽有耀眼表现，但作品嘈杂且缺乏推进力；她饰演一名法官，并需面对针对儿子的指控。"
     },
     {
       "sourceId": "nyt-world",
@@ -4062,9 +3776,10 @@
       "title": "The Bukeleization of the Americas",
       "url": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
       "excerpt": "Why is the president of El Salvador one of the most popular leaders in the Western Hemisphere?",
-      "publishedAt": "2026-12-01T20:47:19.000Z",
+      "publishedAt": "2026-12-02T05:51:34.000Z",
       "category": "politics",
-      "source": "NYT World"
+      "source": "NYT World",
+      "summary": "文章分析萨尔瓦多总统纳伊布·布克莱领导的政治模式及其在美洲的影响，探讨其为何成为西半球最受欢迎领导人之一，并审视相关做法能否复制。"
     },
     {
       "sourceId": "nyt-world",
@@ -4235,7 +3950,8 @@
       "excerpt": "路透社1日引述知情人士報導，中國近幾週在低地球軌道測試一種可攻擊其他衛星的動能武器。美國國防部證實知悉相關測試，並指太空已被視為作戰領域；中國駐美使館則表示並不知情，但強調中方主張和平利用外太空，「反對太空軍備競賽」。",
       "publishedAt": "2026-12-02T05:21:00.000Z",
       "category": "politics",
-      "source": "DW 中文"
+      "source": "DW 中文",
+      "summary": "路透社援引知情人士称，中国近几周在低地球轨道测试可攻击其他卫星的动能武器；美国国防部确认获悉，中国驻美使馆称不知情，并反对太空军备竞赛。"
     },
     {
       "sourceId": "dw-chinese",
@@ -4244,7 +3960,8 @@
       "excerpt": "在這場長達約12小時的閉門訊問中，輝達（英偉達）執行長黃仁勳聲稱他認為黃樂不是「中國間諜」，並否認自己曾提供敏感資訊給對方。美國國會對於他是否足夠坦白，抱持疑慮；美國總統川普則認為他「很誠實」。",
       "publishedAt": "2026-12-02T04:46:00.000Z",
       "category": "politics",
-      "source": "DW 中文"
+      "source": "DW 中文",
+      "summary": "英伟达首席执行官黄仁勋在约12小时闭门问询中称，不认为黄乐是「中国间谍」，并否认向其提供敏感信息；议员质疑其是否足够坦白，总统特朗普则称他很诚实。"
     },
     {
       "sourceId": "dw-chinese",
@@ -4500,12 +4217,23 @@
     },
     {
       "sourceId": "aljazeera",
+      "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
+      "url": "https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road?traffic_source=rss",
+      "excerpt": "Excavation near Sheshnag Lake sparks fears of ecological destruction as India pushes through infrastructure projects.",
+      "publishedAt": "2026-12-02T05:37:40.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "印度在喜马拉雅山地区修筑道路时动用推土机开挖什什纳格湖附近，引发克什米尔居民抗议；相关基础设施项目加剧了当地对生态破坏的担忧。"
+    },
+    {
+      "sourceId": "aljazeera",
       "title": "OpenAI models beat UK’s toughest-ever cybersecurity test",
       "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss",
       "excerpt": "AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
       "publishedAt": "2026-12-02T05:03:15.000Z",
       "category": "politics",
-      "source": "Al Jazeera"
+      "source": "Al Jazeera",
+      "summary": "英国人工智能安全研究所称，开放人工智能公司的「GPT-6.2 Astra」和「GPT-6 Astra」能够击败最佳实践网络安全措施，通过英国有史以来最严苛的测试。"
     },
     {
       "sourceId": "aljazeera",
@@ -4514,7 +4242,8 @@
       "excerpt": "Lawmakers vote against ratifying a referendum in which residents of Bougainville overwhelmingly chose independence.",
       "publishedAt": "2026-12-02T04:50:35.000Z",
       "category": "politics",
-      "source": "Al Jazeera"
+      "source": "Al Jazeera",
+      "summary": "巴布亚新几内亚议员投票拒绝批准布干维尔独立公投结果；当地居民此前以压倒性多数选择独立，但独立议程未获联邦立法机构认可。"
     },
     {
       "sourceId": "aljazeera",
@@ -4523,7 +4252,8 @@
       "excerpt": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
       "publishedAt": "2026-12-02T04:44:15.000Z",
       "category": "politics",
-      "source": "Al Jazeera"
+      "source": "Al Jazeera",
+      "summary": "伊朗议会议长警告，若美国不解除对伊朗港口的封锁，将实施报复并威胁海湾石油出口；美国总统特朗普同时表示，目前无意达成协议。"
     },
     {
       "sourceId": "aljazeera",
@@ -4532,7 +4262,8 @@
       "excerpt": "The bill would allow state attorneys general and victims to sue the federal government for the release of more records.",
       "publishedAt": "2026-12-02T04:41:23.000Z",
       "category": "politics",
-      "source": "Al Jazeera"
+      "source": "Al Jazeera",
+      "summary": "美国众议院通过法案，要求进一步公布爱泼斯坦案文件；法案将允许州总检察长及受害者起诉联邦政府，以促成更多记录公开。"
     },
     {
       "sourceId": "aljazeera",
@@ -4541,7 +4272,8 @@
       "excerpt": "Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill.",
       "publishedAt": "2026-12-02T04:36:14.000Z",
       "category": "politics",
-      "source": "Al Jazeera"
+      "source": "Al Jazeera",
+      "summary": "英伟达首席执行官黄仁勋在国会山接受议员约11小时闭门问询；议员对其证词作出反应，相关问询涉及他是否向所谓中国间谍提供敏感信息。"
     },
     {
       "sourceId": "aljazeera",
@@ -4711,15 +4443,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
       "excerpt": "The legendary businessman beat the market for decades with his slow-and-steady philosophy.",
       "publishedAt": "2026-12-01T23:17:07.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-      "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
-      "excerpt": "Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds.",
-      "publishedAt": "2026-12-01T22:58:14.000Z",
       "category": "politics",
       "source": "Al Jazeera"
     },
