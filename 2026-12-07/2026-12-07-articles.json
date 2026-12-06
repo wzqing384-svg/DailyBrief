@@ -6,7 +6,7 @@
       "title": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "excerpt": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "meta": "C++ · ★ 53,704 · 🍴 6,197 · 📈 1,171 stars today",
+      "meta": "C++ · ★ 53,710 · 🍴 6,197 · 📈 1,171 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -15,7 +15,7 @@
       "title": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "excerpt": "Bitcoin Core integration/staging tree",
-      "meta": "C++ · ★ 91,671 · 🍴 39,717 · 📈 276 stars today",
+      "meta": "C++ · ★ 91,672 · 🍴 39,717 · 📈 276 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -24,7 +24,7 @@
       "title": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "excerpt": "",
-      "meta": "Python · ★ 21,318 · 🍴 3,120 · 📈 498 stars today",
+      "meta": "Python · ★ 21,321 · 🍴 3,120 · 📈 498 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -42,7 +42,7 @@
       "title": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "excerpt": "Local inference engine optimized for NVIDIA Blackwell",
-      "meta": "C++ · ★ 3,380 · 🍴 608 · 📈 304 stars today",
+      "meta": "C++ · ★ 3,383 · 🍴 609 · 📈 304 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -51,7 +51,7 @@
       "title": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "excerpt": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "meta": "TypeScript · ★ 32,552 · 🍴 2,792 · 📈 702 stars today",
+      "meta": "TypeScript · ★ 32,553 · 🍴 2,792 · 📈 702 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -69,7 +69,7 @@
       "title": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "excerpt": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "meta": "Python · ★ 124,476 · 🍴 13,979 · 📈 736 stars today",
+      "meta": "Python · ★ 124,479 · 🍴 13,980 · 📈 736 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -78,7 +78,7 @@
       "title": "RinDig/icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
       "excerpt": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "meta": "Python · ★ 7,215 · 🍴 633 · 📈 2,810 stars today",
+      "meta": "Python · ★ 7,223 · 🍴 633 · 📈 2,810 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -96,7 +96,7 @@
       "title": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "excerpt": "The Open Standard for Generative UI",
-      "meta": "TypeScript · ★ 19,224 · 🍴 1,421 · 📈 1,055 stars today",
+      "meta": "TypeScript · ★ 19,230 · 🍴 1,421 · 📈 1,055 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -105,7 +105,7 @@
       "title": "ArnasDon/wacrm",
       "url": "https://github.com/ArnasDon/wacrm",
       "excerpt": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "meta": "TypeScript · ★ 3,561 · 🍴 7,459 · 📈 357 stars today",
+      "meta": "TypeScript · ★ 3,563 · 🍴 7,459 · 📈 357 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -114,7 +114,7 @@
       "title": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "excerpt": "Autonomous Hacking Agent for Red Team",
-      "meta": "Python · ★ 7,765 · 🍴 1,561 · 📈 73 stars today",
+      "meta": "Python · ★ 7,767 · 🍴 1,561 · 📈 73 stars today",
       "category": "tech",
       "source": "GitHub Trending"
     },
@@ -142,6 +142,15 @@
       "url": "https://www.v2ex.com/t/1262160",
       "excerpt": "38 回复 · Apple 节点",
       "publishedAt": "2026-12-04T06:23:55.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "为什么 rust 这么难学",
+      "url": "https://www.v2ex.com/t/1253665",
+      "excerpt": "35 回复 · Rust 节点",
+      "publishedAt": "2026-11-02T01:44:29.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -335,23 +344,13 @@
       "source": "V2EX"
     },
     {
-      "sourceId": "v2ex-hot",
-      "title": "做了个简单明了实用的日程管理工具，可本地可远程同步 caldav，支持苹果、统信、Windows",
-      "url": "https://www.v2ex.com/t/1258699",
-      "excerpt": "4 回复 · Linux 节点",
-      "publishedAt": "2026-11-21T02:18:54.000Z",
-      "category": "tech",
-      "source": "V2EX"
-    },
-    {
       "sourceId": "openai-news",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "publishedAt": "2026-12-05T09:00:00.000Z",
       "category": "tech",
-      "source": "OpenAI News",
-      "summary": "OpenAI与Anthropic联合声明称，部分网络所用密码学方案存在弱点，支持加快采用美国国家标准与技术研究院的后量子密码标准，并指出这些标准不受相关弱点影响。"
+      "source": "OpenAI News"
     },
     {
       "sourceId": "openai-news",
@@ -360,8 +359,7 @@
       "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "category": "tech",
-      "source": "OpenAI News",
-      "summary": "OpenAI扩大加州公共部门人工智能服务：符合条件的州及地方政府机构可申请ChatGPT企业版，每名用户免月度平台费，使用量享50%折扣，并可提交报价申请。"
+      "source": "OpenAI News"
     },
     {
       "sourceId": "openai-news",
@@ -370,8 +368,7 @@
       "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "category": "tech",
-      "source": "OpenAI News",
-      "summary": "OpenAI客户案例称，Sierra借助Codex在两天内完成原本需三个月的工作，并扩建内部人工智能平台，用于查找答案、准备会议、编写代码等员工任务。"
+      "source": "OpenAI News"
     },
     {
       "sourceId": "openai-news",
@@ -389,8 +386,7 @@
       "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "category": "tech",
-      "source": "OpenAI News",
-      "summary": "Intuit与OpenAI共同构建NightFalcon，将Intuit的业务上下文与OpenAI的网络安全能力结合，用于自动调查复杂工作流并指导问题修复，帮助企业强化安全流程。"
+      "source": "OpenAI News"
     },
     {
       "sourceId": "openai-news",
@@ -624,8 +620,7 @@
       "excerpt": "",
       "publishedAt": "2026-12-04T15:30:06.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog",
-      "summary": "Hugging Face介绍Ash，称其是面向边缘设备打造的领先物理人工智能模型，强调在终端侧运行与部署；现有摘要未披露参数规模、基准成绩或具体应用。"
+      "source": "Hugging Face Blog"
     },
     {
       "sourceId": "huggingface-blog",
@@ -634,8 +629,7 @@
       "excerpt": "",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog",
-      "summary": "Hugging Face介绍Qwen 4，将该模型定位为搭载前沿智能的端侧模型，强调在设备本地运行；摘要未提供参数规模、性能基准、许可信息或部署要求。"
+      "source": "Hugging Face Blog"
     },
     {
       "sourceId": "huggingface-blog",
@@ -644,8 +638,7 @@
       "excerpt": "",
       "publishedAt": "2026-12-03T15:55:32.000Z",
       "category": "tech",
-      "source": "Hugging Face Blog",
-      "summary": "Hugging Face介绍Molmo 3，聚焦为开放视觉语言模型加入三维理解和定位能力，以增强模型对三维场景的识别与对象锚定；摘要未披露性能基准或参数规模。"
+      "source": "Hugging Face Blog"
     },
     {
       "sourceId": "huggingface-blog",
@@ -1197,8 +1190,7 @@
       "excerpt": "",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "category": "tech",
-      "source": "TLDR AI",
-      "summary": "2026年12月4日每日简报汇总三项人工智能动态：Qwen 4主打端侧智能，Cognition估值达到780亿美元，并列出Anthropic的「蜜标」主题；摘要未提供更多细节。"
+      "source": "TLDR AI"
     },
     {
       "sourceId": "tldr-ai",
@@ -1648,8 +1640,7 @@
       "excerpt": "A systems thinking approach to AI Engineering",
       "publishedAt": "2026-12-06T21:52:58.000Z",
       "category": "tech",
-      "source": "Latent Space",
-      "summary": "文章提出将系统思维引入人工智能工程，主张从整体视角审视系统目标、组件关系与运行过程，为人工智能系统的设计、构建和优化提供系统化方法框架。"
+      "source": "Latent Space"
     },
     {
       "sourceId": "latent-space",
@@ -1658,8 +1649,7 @@
       "excerpt": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "publishedAt": "2026-12-06T05:37:01.000Z",
       "category": "tech",
-      "source": "Latent Space",
-      "summary": "文章预览NeurIPS 2026，介绍alphaXiv评选的2026年100篇热门论文，重点涵盖递归智能体、自蒸馏和更快推理，并讨论如何筛选论文及降低读者试用门槛。"
+      "source": "Latent Space"
     },
     {
       "sourceId": "latent-space",
@@ -1668,8 +1658,7 @@
       "excerpt": "December 4, 2026 — Is this loss?",
       "publishedAt": "2026-12-05T02:53:58.000Z",
       "category": "tech",
-      "source": "Latent Space",
-      "summary": "2026年12月4日，文章关注Anthropic加入OpenAI与MAI的预训练曲线展示，并以「这是损失吗？」提出疑问；摘要未披露具体曲线数据或相关结论。"
+      "source": "Latent Space"
     },
     {
       "sourceId": "latent-space",
@@ -1678,8 +1667,7 @@
       "excerpt": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
       "publishedAt": "2026-12-04T19:48:56.000Z",
       "category": "tech",
-      "source": "Latent Space",
-      "summary": "文章访谈埃迪·西格尔与休·温伯利，聚焦Anthropic在Ode人工智能服务上的15亿美元布局，介绍代码成本下降后的项目筛选方法、小团队模式及服务定价。"
+      "source": "Latent Space"
     },
     {
       "sourceId": "latent-space",
@@ -1688,8 +1676,7 @@
       "excerpt": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
       "publishedAt": "2026-12-04T18:24:42.000Z",
       "category": "tech",
-      "source": "Latent Space",
-      "summary": "文章介绍人工智能评测平台Artificial Analysis第五版排行榜的重建过程。该平台最初是悉尼的一个业余项目，后来成为工程师在模型发布时频繁查阅的榜单。"
+      "source": "Latent Space"
     },
     {
       "sourceId": "latent-space",
@@ -1698,8 +1685,7 @@
       "excerpt": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
       "publishedAt": "2026-12-04T04:47:10.000Z",
       "category": "tech",
-      "source": "Latent Space",
-      "summary": "2026年12月3日报道聚焦智能体热潮：Cognition估值升至780亿美元，Baseten达300亿美元；摘要还称，Devin背后的公司及其一家推理提供商融资超过60亿美元。"
+      "source": "Latent Space"
     },
     {
       "sourceId": "latent-space",
@@ -1708,8 +1694,7 @@
       "excerpt": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
       "publishedAt": "2026-12-04T04:16:07.000Z",
       "category": "tech",
-      "source": "Latent Space",
-      "summary": "文章深入解读Grok Bot 1.0及SpaceXSI的劳伦·陈与马特·帕尔默。马特加入Cursor后，以不通过Slack联系新经理李·罗宾逊为挑战，让Grok Bot访问团队知识库并学习。"
+      "source": "Latent Space"
     },
     {
       "sourceId": "latent-space",
@@ -1920,12 +1905,53 @@
     },
     {
       "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 7",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+      "excerpt": "Oil steadied after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+      "publishedAt": "2026-12-06T23:03:02.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "国际油价在连续两日下跌后，于12月7日企稳。中东持续敌对行动引发供应中断担忧，市场关注冲突是否升级；报道未列明布伦特及西得克萨斯中质原油价格。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
+      "excerpt": "Hedge funds have turned bearish on the Australian dollar for the first time in a year as concerns over the artificial-intelligence trade and expectations for interest-rate cuts threaten to deepen the currency’s decline.",
+      "publishedAt": "2026-12-06T23:02:29.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "对冲基金自2025年以来首次看跌澳元，担忧人工智能交易降温及降息预期令货币进一步走弱；报道未披露基金仓位规模、澳元具体跌幅或澳大利亚央行政策变化。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+      "excerpt": "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing.",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "美国主要证券交易所将转为每周五天、每天23小时交易，周一亚洲早盘率先开市，覆盖亚洲市场交易时段；报道未说明具体生效日期、参与交易所及成交量影响。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
+      "excerpt": "Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar, reflecting growing expectations of US interest-rate hikes and China’s efforts to slow its currency’s gains.",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "离岸人民币交易员增加对冲，以防范人民币兑美元进一步下跌。美国利率加息预期上升，加上中国抑制人民币升势，构成汇价反转风险；报道未披露具体汇率或仓位数据。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
       "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
       "excerpt": "Asian stocks may open lower Monday, tracking losses in US peers as weak jobs data and renewed concerns over the artificial-intelligence trade dimmed hopes for a year-end rally.",
       "publishedAt": "2026-12-06T22:12:43.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "亚洲股市周一或低开，跟随美国同业走弱。美国疲弱就业数据及人工智能交易再受质疑，令年末涨势预期降温；报道未提供主要指数点位或跌幅。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1934,7 +1960,8 @@
       "excerpt": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
       "publishedAt": "2026-12-06T19:26:14.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "斯洛文尼亚选民否决允许更富裕公民减缴税款及社保缴费的方案，打击总理亚内兹·扬萨的关键施政议程；报道未披露反对票数、方案内容及后续安排。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1943,7 +1970,8 @@
       "excerpt": "Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
       "publishedAt": "2026-12-06T19:53:07.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "债券交易员对美联储2027年利率路径的分歧达到2023年以来最大，反映市场质疑美联储能否在不拖累经济的情况下压低通胀；报道未给出利率区间或具体预测。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1952,7 +1980,8 @@
       "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Acting US Navy Secretary Hung Cao, Northrop Grumman CEO Kathy Warden, Hadrian CEO Chris Power, Sen.",
       "publishedAt": "2026-12-06T16:43:45.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets"
+      "source": "Bloomberg Markets",
+      "summary": "彭博周末节目聚焦全天候交易准备、美国中央情报局局长谈英伟达丑闻，并连线美国代理海军部长曹洪、诺斯罗普·格鲁曼首席执行官凯茜·沃登；报道未披露调查细节。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2059,42 +2088,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
       "excerpt": "A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging markets. This time, they are staying put.",
       "publishedAt": "2026-12-06T13:30:00.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "CIA Director Flags China Risks in Nvidia Scandal",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
-      "excerpt": "Atlantic staff writer Missy Ryan and Bloomberg Economics defense lead Becca Wasser join hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA concerns about alleged Chinese intelligence links involving Nvidia CEO Jensen Huang and the national security implications of adva",
-      "publishedAt": "2026-12-06T13:24:40.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Could Change Affordable Housing in America",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
-      "excerpt": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with rising vacancies. A post-Covid building boom added nearly 20,000 units to the metro area in 2024 alone, pushing rents down ",
-      "publishedAt": "2026-12-06T13:00:37.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
-      "excerpt": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadline to form a government expires.",
-      "publishedAt": "2026-12-06T12:24:01.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
-      "excerpt": "China’s securities regulator said it pushed major shareholders of 37 listed companies to return more than 19.6 billion yuan ($2.9 billion) in improperly used corporate funds this year, as authorities tightened oversight of corporate governance.",
-      "publishedAt": "2026-12-06T10:47:17.000Z",
       "category": "finance",
       "source": "Bloomberg Markets"
     },
@@ -2285,7 +2278,8 @@
       "excerpt": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
       "publishedAt": "2026-12-06T20:41:00.000Z",
       "category": "finance",
-      "source": "Financial Times"
+      "source": "Financial Times",
+      "summary": "英国《金融时报》梳理曼彻斯特城俱乐部财务违规裁决的六项要点。文件称，一批高管知晓将老板注资伪装成赞助收入的安排，而俱乐部向审计师隐瞒此事。"
     },
     {
       "sourceId": "ft-companies",
@@ -2294,7 +2288,8 @@
       "excerpt": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
       "publishedAt": "2026-12-06T17:28:28.000Z",
       "category": "finance",
-      "source": "Financial Times"
+      "source": "Financial Times",
+      "summary": "英国《金融时报》称，曼彻斯特城俱乐部领导者在完整财务不当行为裁决中受到斥责。独立委员会认定，主席批准并授权将老板注资伪装为赞助收入的计划。"
     },
     {
       "sourceId": "ft-companies",
@@ -2519,7 +2514,8 @@
       "excerpt": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
       "publishedAt": "2026-12-06T18:46:09.000Z",
       "category": "finance",
-      "source": "BBC Business"
+      "source": "BBC Business",
+      "summary": "英国广播公司梳理独立委员会对曼彻斯特城财务违规的958页裁决，重点揭示欺骗手法及背后关键人物。文件称，一批高管知晓将老板注资伪装成赞助收入的计划。"
     },
     {
       "sourceId": "bbc-business",
@@ -2780,7 +2776,8 @@
       "excerpt": "Soaring earnings are confounding the usual gauges",
       "publishedAt": "2026-12-06T18:19:02.000Z",
       "category": "finance",
-      "source": "The Economist Finance"
+      "source": "The Economist Finance",
+      "summary": "《经济学人》称，股市估值难度显著上升，因为企业盈利飙升，使常用估值指标难以准确判断股票价格水平；报道未提供具体市场、估值倍数或盈利增幅。"
     },
     {
       "sourceId": "economist-finance",
@@ -3267,7 +3264,7 @@
       "publishedAt": "2026-12-06T22:51:59.000Z",
       "category": "politics",
       "source": "BBC World",
-      "summary": "加迪·艾森科特已告知以色列总统艾萨克·赫佐格，他准备组建政府。英国广播公司记者乔恩·唐尼森说明，在新政府正式成立前，仍有相关程序和组阁障碍需要处理。"
+      "summary": "加迪·艾森科特已告知以色列总统艾萨克·赫格佐，他准备组建政府；英国广播公司记者乔恩·多尼森说明，新政府正式成立前仍有多项障碍需要处理。"
     },
     {
       "sourceId": "bbc-world",
@@ -3277,7 +3274,7 @@
       "publishedAt": "2026-12-06T21:27:27.000Z",
       "category": "politics",
       "source": "BBC World",
-      "summary": "美国南部多州遭龙卷风袭击，得克萨斯州、阿肯色州、路易斯安那州和密西西比州均报告出现龙卷风。报道画面显示多处遭到破坏，但未说明人员伤亡及具体损失。"
+      "summary": "多场龙卷风袭击美国南部多个州，得克萨斯州、阿肯色州、路易斯安那州和密西西比州均报告出现龙卷风，相关画面显示当地遭到破坏。"
     },
     {
       "sourceId": "bbc-world",
@@ -3458,7 +3455,7 @@
       "publishedAt": "2026-12-06T22:03:52.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "summary": "澳大利亚新南威尔士州卫生部门称，一名刚从中非刚果共和国返程的旅客可能感染埃博拉，现正接受隔离和支援。卫生部门表示，旅客登机时没有症状，返程航班上不具传染性。"
+      "summary": "新南威尔士州卫生部门称，正在隔离一名可能感染埃博拉病毒的居民，或为澳大利亚首例；此人从刚果民主共和国返程，机上无症状，返程时也不具传染性。"
     },
     {
       "sourceId": "guardian-world",
@@ -3503,8 +3500,7 @@
       "excerpt": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labour ",
       "publishedAt": "2026-12-06T22:00:06.000Z",
       "category": "politics",
-      "source": "The Guardian",
-      "summary": "英国保守党领袖克米·巴德诺克计划退出《欧洲人权公约》，工党称此举可能削弱《耶稣受难日协议》并损害英欧关系；欧盟事务大臣将在议员表决英国与欧盟协议前表达担忧。"
+      "source": "The Guardian"
     },
     {
       "sourceId": "guardian-world",
@@ -3547,10 +3543,10 @@
       "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
       "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
       "excerpt": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement: “Earlier today, Gadi Eisenkot took the next step t",
-      "publishedAt": "2026-12-06T22:54:32.000Z",
+      "publishedAt": "2026-12-06T23:04:10.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "summary": "加迪·艾森科特在数周谈判后宣布组建新政府，为本雅明·内塔尼亚胡结束总理任期铺路。美国以色列公共事务委员会同日就相关进展发表声明，新政府仍待完成后续程序。"
+      "summary": "在数周谈判取得突破后，加迪·艾森科特宣布组建新政府，为内塔尼亚胡结束总理任期铺路；美国以色列公共事务委员会就进展发表声明。"
     },
     {
       "sourceId": "guardian-world",
@@ -3560,7 +3556,7 @@
       "publishedAt": "2026-12-06T22:00:09.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "summary": "英国《卫报》纪录片《纳扎》收录24名以色列官员证词，涉及对加沙巴勒斯坦平民的监视与远程杀害。影片将于12月7日下午2时在《卫报》网站免费播出，并已在世界各地影院上映。"
+      "summary": "《纳扎》纪录片收录24名以色列官员的证词，涉及针对加沙巴勒斯坦平民的监控和远程杀害；影片12月7日下午2时在《卫报》网站免费播出，并在全球影院上映。"
     },
     {
       "sourceId": "guardian-world",
@@ -3594,10 +3590,10 @@
       "title": "Gadi Eisenkot Says He Is Ready to Form Government in Israel",
       "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
       "excerpt": "After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.",
-      "publishedAt": "2026-12-06T22:56:12.000Z",
+      "publishedAt": "2026-12-06T23:06:50.000Z",
       "category": "politics",
       "source": "NYT World",
-      "summary": "经过数周谈判，以色列中右翼反对党领袖加迪·艾森科特已告知总统艾萨克·赫佐格，他将组建新政府并提交议会表决；若成功，将接替本雅明·内塔尼亚胡出任总理。"
+      "summary": "加迪·艾森科特在数周谈判后告知以色列总统赫格佐，他已准备好组建政府并提交议会表决；若获通过，将接替本雅明·内塔尼亚胡出任总理。"
     },
     {
       "sourceId": "nyt-world",
@@ -3607,7 +3603,7 @@
       "publishedAt": "2026-12-06T23:01:32.000Z",
       "category": "politics",
       "source": "NYT World",
-      "summary": "也门胡塞武装周日在沙特首都利雅得袭击一座办公大楼。当局称袭击未造成人员伤亡，这是该武装过去一个月第五次损坏利雅得办公塔楼。"
+      "summary": "也门胡塞武装星期日袭击沙特首都利雅得一座办公大楼，当局称无人受伤；这是该组织一个月内第五次以袭击损坏当地办公塔楼。"
     },
     {
       "sourceId": "nyt-world",
@@ -3719,6 +3715,16 @@
     },
     {
       "sourceId": "nyt-world",
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "excerpt": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "publishedAt": "2026-12-06T23:09:18.000Z",
+      "category": "politics",
+      "source": "NYT World",
+      "summary": "乌克兰陆军中将米哈伊洛·德拉帕特伊首次以新任指挥官身份记者会称，前线局势已经稳定，目前没有理由与俄罗斯谈判。"
+    },
+    {
+      "sourceId": "nyt-world",
       "title": "Breaking Ukraine’s Will",
       "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
       "excerpt": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
@@ -3734,7 +3740,7 @@
       "publishedAt": "2026-12-06T21:53:22.000Z",
       "category": "politics",
       "source": "NYT World",
-      "summary": "报道指出，加迪·艾森科特在正式成为以色列总理前仍有工作需要完成。由于所给报道没有提供具体内容，尚无法确认其面临的障碍、所需程序或完成时间表。"
+      "summary": "《纽约时报》直播报道指出，加迪·艾森科特在正式成为以色列总理前仍有工作待办；报道未列明具体障碍、完成期限或下一项安排。"
     },
     {
       "sourceId": "nyt-world",
@@ -3854,15 +3860,6 @@
       "source": "NYT World"
     },
     {
-      "sourceId": "nyt-world",
-      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-      "excerpt": "The authorities said that the situation was under control.",
-      "publishedAt": "2026-12-04T18:14:42.000Z",
-      "category": "politics",
-      "source": "NYT World"
-    },
-    {
       "sourceId": "npr-world",
       "title": "Israel's Gadi Eisenkot announces formation of government",
       "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
@@ -3870,7 +3867,7 @@
       "publishedAt": "2026-12-06T22:49:07.000Z",
       "category": "politics",
       "source": "NPR World",
-      "summary": "加迪·艾森科特已组建联合政府，并准备寻求以色列议会批准。他告知总统艾萨克·赫佐格，若获通过将成为以色列第15任总理，为本雅明·内塔尼亚胡卸任铺路。"
+      "summary": "加迪·艾森科特告知以色列总统赫格佐，他已组成联盟并准备寻求议会批准；若顺利当选，将成为以色列第15任总理。"
     },
     {
       "sourceId": "npr-world",
@@ -3880,7 +3877,7 @@
       "publishedAt": "2026-12-06T22:49:03.000Z",
       "category": "politics",
       "source": "NPR World",
-      "summary": "叙利亚阿萨德政权倒台两年后，地中海沿岸少数族群仍在哀悼死于暴力的人，并担忧新叙利亚是否容许他们拥有生存与发展的空间。"
+      "summary": "叙利亚阿萨德政权倒台两年后，地中海沿岸部分少数族群仍在悼念暴力遇难的亲人，并质疑自己在新叙利亚是否拥有容身之地。"
     },
     {
       "sourceId": "npr-world",
@@ -4232,7 +4229,7 @@
       "publishedAt": "2026-12-06T22:19:56.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "summary": "卡塔尔首相谢赫·穆罕默德表示，中东安全应由地区内部建立，恢复巴勒斯坦人的权利是实现地区稳定以及与以色列关系正常化的关键。"
+      "summary": "卡塔尔首相谢赫·穆罕默德表示，中东安全应由地区内部机制保障；恢复巴勒斯坦人的权利，是地区稳定以及与以色列关系正常化的关键。"
     },
     {
       "sourceId": "aljazeera",
@@ -4242,7 +4239,7 @@
       "publishedAt": "2026-12-06T22:07:48.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "summary": "卡塔尔首相谢赫·穆罕默德表示，结束针对巴勒斯坦人的暴力是当前优先事项，卡塔尔将支持巴勒斯坦人选出的治理者；这一表态同时涉及未来治理安排。"
+      "summary": "卡塔尔首相表示，结束针对巴勒斯坦人的暴力是当务之急，并强调卡塔尔将支持巴勒斯坦人自行选择、授权的治理者。"
     },
     {
       "sourceId": "aljazeera",
@@ -4252,7 +4249,7 @@
       "publishedAt": "2026-12-06T21:19:03.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "summary": "冈比亚现任总统阿尤巴·巴罗以39%的得票率赢得第三个总统任期，并在选举中击败主要反对党候选人乌赛努·达尔博。此次结果确认其继续执政。"
+      "summary": "冈比亚现任总统巴罗赢得第三个总统任期；结果显示其获得39%的选票，击败主要反对派候选人乌塞努·达尔博。"
     },
     {
       "sourceId": "aljazeera",
@@ -4261,8 +4258,7 @@
       "excerpt": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
       "publishedAt": "2026-12-06T21:17:08.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "厄瓜多尔一场山体滑坡掩埋一处家庭住宅，造成5名儿童死亡。强降雨与厄尔尼诺现象有关，并引发该国海岸洪水，至少另有3人死亡。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
